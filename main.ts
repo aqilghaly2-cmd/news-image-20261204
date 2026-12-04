@@ -2,6 +2,8 @@
 // Entry program for the make.fun bounty "news-image-20261204"
 // (Sum up 4 December's world news in one image).
 // Writes the repository's entry.png to the output directory, byte for byte.
+// Round 2 image: the completed day — 13 numbered stories, a Bitcoin
+// day-range chart beside the lead, and the day's later reporting folded in.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
